@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">kuikwit</string>
+    
+    <!-- Facebook Configuration -->
+    
+    <!-- Production IDs (Commented out) -->
+    <!-- <string name="facebook_app_id">350573889779581</string> -->
+    <!-- <string name="facebook_client_token">f0f6706915b02df1f2f05252ccb1e779</string> -->
+    <!-- <string name="fb_login_protocol_scheme">fb350573889779581</string> -->
+
+    <!-- Testing IDs -->
+    <string name="facebook_app_id">182095643716855</string>
+    <string name="facebook_client_token">5b84f6b082ac1cef631126802976275c</string>
+    <string name="fb_login_protocol_scheme">fb182095643716855</string>
+    
+    <string name="instagram_client_id">2609251606087274</string>
+    <string name="instagram_client_secret">a1bb94b50a20278f612766baffb39354</string>
+    
+    <string name="whatsapp_config_id">468429192220358</string>
+    
+    <!-- Updated Redirect URI to match valid development URI -->
+    <string name="instagram_redirect_uri">https://salesc.greenmarketing.us/settings/instagram</string>
+</resources>

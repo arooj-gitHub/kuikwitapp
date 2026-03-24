@@ -1,0 +1,1 @@
+-keep class dev.fluttercommunity.plus.share.ShareFileProvider { *; }

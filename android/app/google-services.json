@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "129277113909",
+    "project_id": "kuikwit-app",
+    "storage_bucket": "kuikwit-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:129277113909:android:7e5caa5df00911697da37c",
+        "android_client_info": {
+          "package_name": "com.example.kuikwit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwiWIfN_wxBxF0OvflT_cIElm8AYDl0pg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
